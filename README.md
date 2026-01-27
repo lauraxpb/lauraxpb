@@ -1,16 +1,58 @@
-## Hi there 👋
+# 👋 Hi, I’m Laura Pineda
 
-<!--
-**lauraxpb/lauraxpb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a software engineering & mathematics student with a strong passion for **data science**, **artificial intelligence**, and building practical projects that solve real problems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I’m Working On
+
+* **AI-powered projects** focused on automation, insights, and data-driven decision making
+* **Data science experiments** involving analysis, visualization, and modeling
+* **Web development** projects that combine clean UX with intelligent backends
+
+---
+
+## 🧠 Main Interests
+
+* **Data Science**
+* **Machine Learning**
+* **Deep Learning**
+* **Natural Language Processing**
+* **AI Tools & Automation**
+* **Algorithms & Math**
+
+---
+
+## 📌 Skills & Tools
+
+### Languages
+
+* Python
+* JavaScript / TypeScript
+* SQL 
+
+### Data Science & AI
+
+* NumPy, pandas, scikit-learn
+* TensorFlow / PyTorch
+* NLP & text processing
+
+### Web & Dev
+
+* React / Next.js
+* REST APIs
+* MongoDB
+
+---
+
+## 🧩 What I’m Learning Next
+
+* Advanced machine learning pipelines
+* Production-ready AI systems
+* More NLP & generative AI applications
+
+---
+
+## 📫 Let’s Connect
+
+If you want to collaborate or just chat about AI and data science, feel free to reach out!
