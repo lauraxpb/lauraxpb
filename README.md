@@ -15,11 +15,11 @@ I’m a software engineering & mathematics student with a strong passion for **d
 ## 🧠 Main Interests
 
 * **Data Science**
+* * **Algorithms & Math**
 * **Machine Learning**
 * **Deep Learning**
 * **Natural Language Processing**
 * **AI Tools & Automation**
-* **Algorithms & Math**
 
 ---
 
@@ -42,14 +42,6 @@ I’m a software engineering & mathematics student with a strong passion for **d
 * React / Next.js
 * REST APIs
 * MongoDB
-
----
-
-## 🧩 What I’m Learning Next
-
-* Advanced machine learning pipelines
-* Production-ready AI systems
-* More NLP & generative AI applications
 
 ---
 
