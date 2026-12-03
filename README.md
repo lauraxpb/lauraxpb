@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Laura Pineda
 
-I’m a software engineering & mathematics student with a strong passion for **data science**, **artificial intelligence**, and building practical projects that solve real problems.
+I’m a software engineering & mathematics student with a strong passion for **data science**, **artificial intelligence**, **cognitive sciences** and building practical projects that solve real problems.
 
 ---
 
@@ -8,14 +8,13 @@ I’m a software engineering & mathematics student with a strong passion for **d
 
 * **AI-powered projects** focused on automation, insights, and data-driven decision making
 * **Data science experiments** involving analysis, visualization, and modeling
-* **Web development** projects that combine clean UX with intelligent backends
-
+* **Human cognition** curiosity-based projects, exploring the intersection with technology & AI
 ---
 
 ## 🧠 Main Interests
 
 * **Data Science**
-* * **Algorithms & Math**
+* **Algorithms & Math**
 * **Machine Learning**
 * **Deep Learning**
 * **Natural Language Processing**
@@ -29,7 +28,9 @@ I’m a software engineering & mathematics student with a strong passion for **d
 
 * Python
 * JavaScript / TypeScript
-* SQL 
+* Java
+* SQL
+* MongoDB
 
 ### Data Science & AI
 
